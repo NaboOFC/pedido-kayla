@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Kayla ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#050505;
+color:white;
+overflow-x:hidden;
+}
+
+body::before{
+content:'';
+position:fixed;
+width:100%;
+height:100%;
+background:
+radial-gradient(circle at top,#6d0000 0%,#050505 60%);
+z-index:-2;
+}
+
+.stars{
+position:fixed;
+width:100%;
+height:100%;
+overflow:hidden;
+z-index:-1;
+}
+
+.star{
+position:absolute;
+width:2px;
+height:2px;
+background:white;
+border-radius:50%;
+animation:blink 2s infinite;
+}
+
+@keyframes blink{
+50%{opacity:.2;}
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:4rem;
+color:#ff3c3c;
+margin-bottom:15px;
+}
+
+.hero p{
+max-width:700px;
+font-size:1.2rem;
+}
+
+.btn{
+margin-top:30px;
+padding:15px 35px;
+border:none;
+border-radius:50px;
+background:#c40000;
+color:white;
+font-size:1.1rem;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.section{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:60px 20px;
+}
+
+.card{
+max-width:900px;
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(10px);
+padding:40px;
+border-radius:25px;
+border:1px solid rgba(255,255,255,.1);
+text-align:center;
+}
+
+.card h2{
+color:#ff4040;
+margin-bottom:20px;
+}
+
+.counter{
+font-size:2rem;
+margin-top:20px;
+font-weight:bold;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:40px;
+}
+
+.gallery img{
+width:100%;
+border-radius:20px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.04);
+}
+
+.love-list{
+display:flex;
+flex-direction:column;
+gap:25px;
+font-size:1.5rem;
+}
+
+.final{
+text-align:center;
+padding:120px 20px;
+}
+
+.final h1{
+font-size:4rem;
+color:#ff4d4d;
+margin-bottom:20px;
+}
+
+.question{
+font-size:2.5rem;
+margin:40px 0;
+}
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.yes,.no{
+padding:18px 35px;
+font-size:1.2rem;
+border:none;
+border-radius:50px;
+cursor:pointer;
+}
+
+.yes{
+background:#ff0033;
+color:white;
+}
+
+.no{
+background:white;
+position:relative;
+}
+
+#success{
+display:none;
+margin-top:50px;
+font-size:2rem;
+color:#ff5b5b;
+animation:fade 1s;
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+.heart{
+position:fixed;
+color:red;
+animation:fall linear infinite;
+pointer-events:none;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-100px);
+opacity:1;
+}
+100%{
+transform:translateY(110vh);
+opacity:0;
+}
+}
+
+</style>
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+
+<audio id="music" loop>
+<!-- SUBSTITUA PELO ARQUIVO DA MÚSICA -->
+<source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<section class="hero">
+<h1>Para Kayla ❤️</h1>
+
+<p>
+Antes de continuar...
+quero que você saiba que tudo o que está aqui foi feito pensando em você.
+</p>
+
+<button class="btn" onclick="startExperience()">
+Entrar ❤️
+</button>
+</section>
+
+<section class="section">
+<div class="card">
+
+<h2>Onde tudo começou</h2>
+
+<p>
+05 de Junho de 2026.
+</p>
+
+<p>
+No servidor do Zezão, no Discord.
+</p>
+
+<p style="margin-top:20px;">
+Eu não imaginava que aquela conversa mudaria tanto a minha vida.
+</p>
+
+<div class="counter" id="counter"></div>
+
+</div>
+</section>
+
+<section class="section">
+<div class="card">
+
+<h2>Nossa História 🎮</h2>
+
+<p>
+Você entrou na minha vida quando eu menos esperava.
+</p>
+
+<br>
+
+<p>
+No começo nós dois tínhamos medo.
+</p>
+
+<p>
+Você tinha medo que eu te bloqueasse.
+</p>
+
+<p>
+E eu tinha medo que você me bloqueasse.
+</p>
+
+<br>
+
+<p>
+Mas mesmo com todos os traumas...
+nós continuamos.
+</p>
+
+<br>
+
+<p>
+No dia seguinte já estávamos jogando juntos,
+rindo,
+conversando,
+e compartilhando nossas vidas.
+</p>
+
+<br>
+
+<p>
+Sem perceber,
+você se tornou uma das pessoas mais importantes para mim.
+</p>
+
+</div>
+</section>
+
+<section class="section">
+<div class="card">
+
+<h2>As coisas que eu amo em você ❤️</h2>
+
+<div class="love-list">
+
+<div>❤️ Eu amo conversar com você.</div>
+
+<div>🎮 Eu amo jogar com você.</div>
+
+<div>😂 Eu amo rir com você.</div>
+
+<div>🌙 Eu amo passar horas ouvindo você.</div>
+
+<div>📚 Eu amo o jeito que você me incentiva a estudar.</div>
+
+<div>💼 Eu amo o jeito que você me motiva a buscar meus sonhos.</div>
+
+<div>✨ Eu amo a pessoa incrível que você é.</div>
+
+<div>🖤 Eu amo tudo em você.</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<div class="card">
+
+<h2>Galeria Anime 🌹</h2>
+
+<div class="gallery">
+
+<img src="anime1.jpg">
+<img src="anime2.jpg">
+<img src="anime3.jpg">
+<img src="anime4.jpg">
+<img src="anime5.jpg">
+
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<div class="card">
+
+<h2>Mushoku Tensei ✨</h2>
+
+<p>
+Entre tantos animes...
+</p>
+
+<p>
+Entre tantas pessoas...
+</p>
+
+<p>
+Entre tantas possibilidades...
+</p>
+
+<br>
+
+<p>
+Eu fico feliz por ter encontrado alguém que compartilha comigo os mesmos gostos,
+os mesmos sonhos,
+e os mesmos momentos especiais.
+</p>
+
+<br>
+
+<p>
+Obrigado por fazer parte da minha aventura.
+</p>
+
+</div>
+</section>
+
+<section class="final">
+
+<h1>Kayla ❤️</h1>
+
+<p style="max-width:900px;margin:auto;font-size:1.2rem;line-height:2;">
+Você me ajudou a voltar a estudar.
+<br>
+Você me ajudou a acreditar mais em mim.
+<br>
+Você me mostrou que ainda existem pessoas incríveis no mundo.
+<br><br>
+
+Eu amo seus olhos.
+<br>
+Eu amo seu sorriso.
+<br>
+Eu amo seu cabelo.
+<br>
+Eu amo sua personalidade.
+<br>
+Eu amo a forma como você me faz querer ser alguém melhor.
+<br><br>
+
+Mesmo morando longe...
+você conseguiu ficar perto do meu coração.
+<br><br>
+
+E existe uma pergunta que eu quero fazer...
+</p>
+
+<div class="question">
+Kayla, você aceita namorar comigo? ❤️
+</div>
+
+<div class="buttons">
+
+<button class="yes" onclick="acceptLove()">
+SIM ❤️
+</button>
+
+<button class="no" id="noBtn">
+NÃO 😅
+</button>
+
+</div>
+
+<div id="success">
+❤️ VOCÊ FEZ O GUILHERME A PESSOA MAIS FELIZ DO MUNDO ❤️
+</div>
+
+</section>
+
+<script>
+
+function startExperience(){
+document.getElementById("music").play();
+window.scrollTo({
+top:window.innerHeight,
+behavior:"smooth"
+});
+}
+
+const startDate = new Date("2026-06-05T00:00:00");
+
+function updateCounter(){
+
+const now = new Date();
+
+const diff = now - startDate;
+
+const days = Math.floor(diff / (1000*60*60*24));
+
+document.getElementById("counter").innerHTML =
+"Já se passaram <span style='color:#ff4b4b'>" +
+days +
+"</span> dias desde que você entrou na minha vida ❤️";
+
+}
+
+updateCounter();
+
+function createHeart(){
+
+const heart = document.createElement("div");
+
+heart.classList.add("heart");
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(Math.random()*20+10)+"px";
+
+heart.style.animationDuration=
+(Math.random()*4+4)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},8000);
+
+}
+
+setInterval(createHeart,300);
+
+const noBtn = document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover",()=>{
+
+const x=Math.random()*(window.innerWidth-150);
+const y=Math.random()*(window.innerHeight-80);
+
+noBtn.style.position="fixed";
+noBtn.style.left=x+"px";
+noBtn.style.top=y+"px";
+
+});
+
+function acceptLove(){
+
+document.getElementById("success").style.display="block";
+
+for(let i=0;i<50;i++){
+setTimeout(createHeart,i*100);
+}
+
+}
+
+for(let i=0;i<150;i++){
+
+let star=document.createElement("div");
+
+star.classList.add("star");
+
+star.style.left=Math.random()*100+"%";
+star.style.top=Math.random()*100+"%";
+
+document.getElementById("stars").appendChild(star);
+
+}
+
+</script>
+
+</body>
+</html>
